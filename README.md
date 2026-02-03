@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a practical, learning-by-building software engineer in the making<br>I’m looking for clarity, stability, and a role where my skills actually matter.<br>I’m learning Java, full-stack development, testing, and how real software is built.<br>How can I turn my current skills into a stable and meaningful career?<br>I balance coding logic with debate confidence and cricket discipline
+Computer Science graduate with hands-on experience in Java and full-stack web development. I enjoy building scalable, user-focused applications using React and the MERN stack, with a strong foundation in OOPS, DBMS, and SQL. Experienced in refactoring code, developing REST APIs, and implementing role-based authentication. Currently focused on improving software quality, backend logic, and real-world problem solving.
 
 
 ## 🌐 Socials:
